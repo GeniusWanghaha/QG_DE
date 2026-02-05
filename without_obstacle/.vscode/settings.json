@@ -1,0 +1,6 @@
+{
+    "python.analysis.extraPaths": [
+        "./Metodos",
+        "./Metodos_com_obst"
+    ]
+}

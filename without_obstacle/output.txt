@@ -1,0 +1,18 @@
+=== Classical DE (N=64) Statistics ===
+Success Rate (tc): 88.60%
+Avg Iterations (mi): 121.73
+Avg FK Calls (mf): 7854.66
+Std Dev Iterations: 34.89
+
+=== QGPSO (N=256) Statistics ===
+Success Rate (tc): 75.90%
+Avg Iterations (mi): 51.06
+Avg FK Calls (mf): 1807.26
+Std Dev Iterations: 34.01
+
+=== HA-QG-DE (N=64) Statistics ===
+Success Rate (tc): 90.40%
+Avg Iterations (mi): 44.74
+Avg FK Calls (mf): 3643.42
+Std Dev Iterations: 16.22
+------------------------------
